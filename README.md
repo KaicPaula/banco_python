@@ -1,2 +1,11 @@
 # banco_python
-Desenvolvimento de um sistema de simulação bancária em Python, utilizando arquivos JSON para persistência de dados. O projeto foca na aplicação de lógica de programação, manipulação de arquivos e tratamento de erros, visando o domínio dos princípios da linguagem
+Projeto criado com foco em aprendizado.
+Objetivos:
+- Manipulação de JSON
+- Estruturação de menus
+- Validação de dados
+- Lógica de transferência entre contas
+
+Status:
+- Em desenvolvimento
+- Contém pontos a melhorar propositalmente para acompanhar evolução
